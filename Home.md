@@ -12,24 +12,18 @@ Le Système de Gestion des Salles (SRU) est une application développée pour op
 
 ## 📚 Documentation disponible
 
-### [Guide Utilisateur](./user-guide.md)
+### Guide Utilisateur
 Guide complet pour les utilisateurs finaux, couvrant :
 - Installation et démarrage rapide
 - Utilisation des fonctionnalités principales
 - Astuces et résolution des problèmes courants
 
-### [Guide Développeur](./developer-guide.md)
+### Guide Développeur
 Documentation technique détaillée incluant :
 - Architecture du système
 - Guide de maintenance
 - Pistes d'évolution
 - Bonnes pratiques de développement
-
-### [Documentation des Tests](../spec/)
-Suite de tests complète avec :
-- Tests unitaires pour chaque spécification
-- Instructions d'exécution
-- Guide de maintenance des tests
 
 ## 🚀 État actuel du projet
 
