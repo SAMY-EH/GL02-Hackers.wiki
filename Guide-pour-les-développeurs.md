@@ -78,7 +78,7 @@ Pour ajouter une nouvelle fonctionnalité :
 
 ### Plan de tests
 
-Le plan de tests complet est disponible ici : [[Plan de Tests](https://docs.google.com/document/d/1jJDmC8MS_kRzt9ozTYMdgke6CfzGgAYmW4KDgHoMY3E/edit?usp=sharing)](https://docs.google.com/document/d/1jJDmC8MS_kRzt9ozTYMdgke6CfzGgAYmW4KDgHoMY3E/edit?usp=sharing)
+Le plan de tests complet est disponible ici : [[Plan de Tests](https://docs.google.com/document/d/1jJDmC8MS_kRzt9ozTYMdgke6CfzGgAYmW4KDgHoMY3E/edit?usp=sharing)]
 
 ---
 
